@@ -217,8 +217,8 @@ const CropHealthDetector = () => {
 
   // Replace with your actual API keys
   
-const HUGGING_FACE_API_KEY = process.env.REACT_APP_HUGGING_FACE_API_KEY;
-const GEMINI_API_KEY = process.env.REACT_APP_GEMINI_API_KEY;
+const HUGGING_FACE_API_KEY = import.meta.env.VITE_HUGGING_FACE_API_KEY;
+const GEMINI_API_KEY = import.meta.env.VITE_GEMINI_API_KEY;
 
   // Hardcoded data (kept same as original)
   const healthHistory = [
